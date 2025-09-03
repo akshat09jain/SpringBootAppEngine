@@ -1,0 +1,14 @@
+com\example\demo\DemoApplication.class
+com\example\demo\model\User$UserBuilder.class
+com\example\demo\service\UserService.class
+com\example\demo\model\Student.class
+com\example\demo\model\User.class
+com\example\demo\controller\StudentController.class
+com\example\demo\repository\UserRepository.class
+com\example\demo\config\SecurityConfig.class
+com\example\demo\controller\AppEngineController.class
+com\example\demo\repository\StudentRepository.class
+com\example\demo\config\SpannerConfig.class
+com\example\demo\controller\UserController.class
+com\example\demo\model\RoleEnum.class
+com\example\demo\config\JpaConfig.class

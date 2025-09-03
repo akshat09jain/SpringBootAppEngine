@@ -1,0 +1,14 @@
+runtime: java17
+instance_class: F2
+
+env_variables:
+  SPRING_PROFILES_ACTIVE: "prod"
+
+handlers:
+  - url: /.*
+    script: this field is required, but ignored
+    secure: always
+
+build_env_variables:
+  GOOGLE_USE_BUILD_CACHE: "false"
+  GOOGLE_USE_CONTAINER_REGISTRY: "false"
